@@ -1,0 +1,706 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66A29187-BB18-4FD8-A19E-276AAB7E22E4}|Plural Health_Test\\Plural Health_Test.csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health_test\\patientservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66A29187-BB18-4FD8-A19E-276AAB7E22E4}|Plural Health_Test\\Plural Health_Test.csproj|solutionrelative:plural health_test\\patientservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66A29187-BB18-4FD8-A19E-276AAB7E22E4}|Plural Health_Test\\Plural Health_Test.csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health_test\\appointmentsservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66A29187-BB18-4FD8-A19E-276AAB7E22E4}|Plural Health_Test\\Plural Health_Test.csproj|solutionrelative:plural health_test\\appointmentsservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\iservice\\iappointmentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\iservice\\iappointmentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\service\\appointmentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\service\\appointmentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66A29187-BB18-4FD8-A19E-276AAB7E22E4}|Plural Health_Test\\Plural Health_Test.csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health_test\\baseservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66A29187-BB18-4FD8-A19E-276AAB7E22E4}|Plural Health_Test\\Plural Health_Test.csproj|solutionrelative:plural health_test\\baseservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66A29187-BB18-4FD8-A19E-276AAB7E22E4}|Plural Health_Test\\Plural Health_Test.csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health_test\\testdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66A29187-BB18-4FD8-A19E-276AAB7E22E4}|Plural Health_Test\\Plural Health_Test.csproj|solutionrelative:plural health_test\\testdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\controllers\\clinicscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\controllers\\clinicscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\controllers\\invoicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\controllers\\invoicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\service\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\service\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\iservice\\iinvoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\iservice\\iinvoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\service\\clinicservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\service\\clinicservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\iservice\\iclinicservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\iservice\\iclinicservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\service\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\service\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\iservice\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\iservice\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\dto\\payinvoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\dto\\payinvoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\dto\\createinvoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\dto\\createinvoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\dto\\createinvoiceitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\dto\\createinvoiceitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\dto\\scheduleappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\dto\\scheduleappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\helpers\\timeonlyjsonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\helpers\\timeonlyjsonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Migrations\\20260129204011_second-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Plural Health(Project)\\Migrations\\20260129204011_second-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\dto\\createpatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\dto\\createpatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\dto\\pagedresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\dto\\pagedresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\dto\\appointmentrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\dto\\appointmentrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\entity\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\entity\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\entity\\invoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\entity\\invoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\entity\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\entity\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\entity\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\entity\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\entity\\wallettransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\entity\\wallettransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\entity\\wallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\entity\\wallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\entity\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\entity\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\entity\\clinic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\entity\\clinic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\helpers\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\helpers\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|c:\\users\\samuel olurotimi\\source\\repos\\plural health(project)\\plural health(project)\\plural health(project).http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}|Plural Health(Project)\\Plural Health(Project).csproj|solutionrelative:plural health(project)\\plural health(project).http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 152,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{5a4e9529-b6a0-46b5-be4f-0f0b239bc0eb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{f2bd8fb8-fc94-3dae-a733-fd993c73cc87}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppointmentsServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health_Test\\AppointmentsServiceTests.cs",
+              "RelativeDocumentMoniker": "Plural Health_Test\\AppointmentsServiceTests.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health_Test\\AppointmentsServiceTests.cs",
+              "RelativeToolTip": "Plural Health_Test\\AppointmentsServiceTests.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T11:21:37.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health_Test\\PatientServiceTests.cs",
+              "RelativeDocumentMoniker": "Plural Health_Test\\PatientServiceTests.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health_Test\\PatientServiceTests.cs",
+              "RelativeToolTip": "Plural Health_Test\\PatientServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T11:04:55.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppointmentsService.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Service\\AppointmentsService.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Service\\AppointmentsService.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Service\\AppointmentsService.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Service\\AppointmentsService.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAAGMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:23:51.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppointmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Controllers\\AppointmentsController.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Controllers\\AppointmentsController.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Controllers\\AppointmentsController.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Controllers\\AppointmentsController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:42:16.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAppointmentsService.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\IService\\IAppointmentsService.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\IService\\IAppointmentsService.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\IService\\IAppointmentsService.cs",
+              "RelativeToolTip": "Plural Health(Project)\\IService\\IAppointmentsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:23:21.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Program.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Program.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Program.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Program.cs",
+              "ViewState": "AgIAAA4AAADAMjMzMzPzvxgAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T11:57:48.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseServiceTest.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health_Test\\BaseServiceTest.cs",
+              "RelativeDocumentMoniker": "Plural Health_Test\\BaseServiceTest.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health_Test\\BaseServiceTest.cs",
+              "RelativeToolTip": "Plural Health_Test\\BaseServiceTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T11:08:32.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TestDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health_Test\\TestDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Plural Health_Test\\TestDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health_Test\\TestDbContextFactory.cs",
+              "RelativeToolTip": "Plural Health_Test\\TestDbContextFactory.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T11:07:00.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClinicsController.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Controllers\\ClinicsController.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Controllers\\ClinicsController.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Controllers\\ClinicsController.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Controllers\\ClinicsController.cs",
+              "ViewState": "AgIAABYAAAAAMzMzMzMfwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T10:14:50.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IInvoiceService.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\IService\\IInvoiceService.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\IService\\IInvoiceService.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\IService\\IInvoiceService.cs",
+              "RelativeToolTip": "Plural Health(Project)\\IService\\IInvoiceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:52:50.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InvoiceService.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Service\\InvoiceService.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Service\\InvoiceService.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Service\\InvoiceService.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Service\\InvoiceService.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAkwLMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:53:09.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InvoicesController.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Controllers\\InvoicesController.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Controllers\\InvoicesController.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Controllers\\InvoicesController.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Controllers\\InvoicesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T21:57:57.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PatientsController.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Controllers\\PatientsController.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Controllers\\PatientsController.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Controllers\\PatientsController.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Controllers\\PatientsController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAFcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:40:32.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClinicService.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Service\\ClinicService.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Service\\ClinicService.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Service\\ClinicService.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Service\\ClinicService.cs",
+              "ViewState": "AgIAABMAAACAmZmZmZkRwBIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T10:12:51.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IClinicService.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\IService\\IClinicService.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\IService\\IClinicService.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\IService\\IClinicService.cs",
+              "RelativeToolTip": "Plural Health(Project)\\IService\\IClinicService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T10:12:08.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PatientService.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Service\\PatientService.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Service\\PatientService.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Service\\PatientService.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Service\\PatientService.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAkwKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T09:21:22.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IPatientService.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\IService\\IPatientService.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\IService\\IPatientService.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\IService\\IPatientService.cs",
+              "RelativeToolTip": "Plural Health(Project)\\IService\\IPatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T09:20:39.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PayInvoiceDto.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\PayInvoiceDto.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\DTO\\PayInvoiceDto.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\PayInvoiceDto.cs",
+              "RelativeToolTip": "Plural Health(Project)\\DTO\\PayInvoiceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T22:15:52.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateInvoiceDto.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\CreateInvoiceDto.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\DTO\\CreateInvoiceDto.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\CreateInvoiceDto.cs",
+              "RelativeToolTip": "Plural Health(Project)\\DTO\\CreateInvoiceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T21:57:07.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateInvoiceItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\CreateInvoiceItemDto.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\DTO\\CreateInvoiceItemDto.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\CreateInvoiceItemDto.cs",
+              "RelativeToolTip": "Plural Health(Project)\\DTO\\CreateInvoiceItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T21:55:42.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260129204011_second-migration.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Migrations\\20260129204011_second-migration.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Migrations\\20260129204011_second-migration.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Migrations\\20260129204011_second-migration.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Migrations\\20260129204011_second-migration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T20:40:12.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TimeOnlyJsonConverter.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Helpers\\TimeOnlyJsonConverter.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Helpers\\TimeOnlyJsonConverter.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Helpers\\TimeOnlyJsonConverter.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Helpers\\TimeOnlyJsonConverter.cs",
+              "ViewState": "AgIAAAYAAACAmZmZmZkdwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T20:28:28.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ScheduleAppointmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\ScheduleAppointmentDto.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\DTO\\ScheduleAppointmentDto.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\ScheduleAppointmentDto.cs",
+              "RelativeToolTip": "Plural Health(Project)\\DTO\\ScheduleAppointmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:36:56.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PagedResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\PagedResultDto.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\DTO\\PagedResultDto.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\PagedResultDto.cs",
+              "RelativeToolTip": "Plural Health(Project)\\DTO\\PagedResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:36:17.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreatePatientDto.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\CreatePatientDto.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\DTO\\CreatePatientDto.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\CreatePatientDto.cs",
+              "RelativeToolTip": "Plural Health(Project)\\DTO\\CreatePatientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:35:43.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppointmentRecordDto.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\AppointmentRecordDto.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\DTO\\AppointmentRecordDto.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\DTO\\AppointmentRecordDto.cs",
+              "RelativeToolTip": "Plural Health(Project)\\DTO\\AppointmentRecordDto.cs",
+              "ViewState": "AgIAAAsAAADQzMzMzMw0wA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:33:01.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "InvoiceItem.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\InvoiceItem.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Entity\\InvoiceItem.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\InvoiceItem.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Entity\\InvoiceItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:36:21.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\Invoice.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Entity\\Invoice.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\Invoice.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Entity\\Invoice.cs",
+              "ViewState": "AgIAAA8AAACQmZmZmZkwwBMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:35:04.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\User.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Entity\\User.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\User.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Entity\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T10:24:49.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\Payment.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Entity\\Payment.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\Payment.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Entity\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABQwBcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T10:24:01.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAADgAAACgMTMzMzMrwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T10:29:09.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\Appointment.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Entity\\Appointment.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\Appointment.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Entity\\Appointment.cs",
+              "ViewState": "AgIAABAAAADAzMzMzMwswBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:33:35.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "WalletTransaction.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\WalletTransaction.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Entity\\WalletTransaction.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\WalletTransaction.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Entity\\WalletTransaction.cs",
+              "ViewState": "AgIAAAgAAAAAMzMzMzPzvxAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:32:40.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Wallet.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\Wallet.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Entity\\Wallet.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\Wallet.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Entity\\Wallet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:31:10.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\Patient.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Entity\\Patient.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\Patient.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Entity\\Patient.cs",
+              "ViewState": "AgIAAAsAAABgZmZmZmY3wBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:30:19.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Clinic.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\Clinic.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Entity\\Clinic.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Entity\\Clinic.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Entity\\Clinic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:29:34.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AppointmentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Helpers\\AppointmentStatus.cs",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Helpers\\AppointmentStatus.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Helpers\\AppointmentStatus.cs",
+              "RelativeToolTip": "Plural Health(Project)\\Helpers\\AppointmentStatus.cs",
+              "ViewState": "AgIAABQAAAAgMzMzMzMnwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:26:05.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Plural Health(Project).http",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Plural Health(Project).http",
+              "RelativeDocumentMoniker": "Plural Health(Project)\\Plural Health(Project).http",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\Plural Health(Project)\\Plural Health(Project)\\Plural Health(Project).http",
+              "RelativeToolTip": "Plural Health(Project)\\Plural Health(Project).http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-01-29T10:27:42.025Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 58,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 329,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

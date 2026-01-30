@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Plural Health(Project)", "Plural Health(Project)\Plural Health(Project).csproj", "{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Plural Health_Test", "Plural Health_Test\Plural Health_Test.csproj", "{66A29187-BB18-4FD8-A19E-276AAB7E22E4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F000846-52E1-4C44-AF6C-62E39F1FCCEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66A29187-BB18-4FD8-A19E-276AAB7E22E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66A29187-BB18-4FD8-A19E-276AAB7E22E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66A29187-BB18-4FD8-A19E-276AAB7E22E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66A29187-BB18-4FD8-A19E-276AAB7E22E4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {13385B05-188A-426A-8EA8-03AF18FC421F}
+	EndGlobalSection
+EndGlobal
